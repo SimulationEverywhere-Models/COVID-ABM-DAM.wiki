@@ -19,3 +19,5 @@ Week 7: https://docs.google.com/presentation/d/1ZHdyiW_-4RnWDxKeNXgKLqA1vSdTPtrw
 Week 8: https://docs.google.com/presentation/d/19xfhLrXUcF7uJRMrmEL4Na2brvApPVapRByPyalYOpM/edit?usp=sharing
 
 Week 9: https://docs.google.com/presentation/d/1UT5pvDYPB7ML8V4JUs-5CBbMJW4f4adjn9cSkdzCNDI/edit?usp=sharing
+
+Week 10: https://docs.google.com/presentation/d/1rHkwroDnYmgxc_TusyumZApzNCzZsevZlTClnwcsH38/edit?usp=sharing
