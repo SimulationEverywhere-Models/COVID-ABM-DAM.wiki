@@ -23,3 +23,5 @@ Week 9: https://docs.google.com/presentation/d/1UT5pvDYPB7ML8V4JUs-5CBbMJW4f4adj
 Week 10: https://docs.google.com/presentation/d/1rHkwroDnYmgxc_TusyumZApzNCzZsevZlTClnwcsH38/edit?usp=sharing
 
 Week 11: https://docs.google.com/presentation/d/1VcBZHD6W1UjOu_fwHPgGMRBg95J68HIQLULACvdq1yQ/edit?usp=sharing
+
+Week 12: https://docs.google.com/presentation/d/1O5V2PZfmFT11yNEwf0ylR2wLY2j2KLeMPGUkAz-Yyjk/edit#slide=id.gb8cb158b4f_10_16
