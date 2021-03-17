@@ -33,3 +33,6 @@ Week 14: https://docs.google.com/presentation/d/1A_lN1cPAJrMQB71foZlNI2RBiWfLIIn
 Week 15: https://docs.google.com/presentation/d/1NHiUkHNn0IYbSROz36L4nKeBas1GEMfZ8QZa6poOz40/edit?usp=sharing
 
 Week 16: https://docs.google.com/presentation/d/1nYzU5zqmUQ5V3TNO6TKhCzBejXtzTnj-kAWHPu5aw_k/edit?usp=sharing
+
+Other:
+Oral Presentation: https://docs.google.com/presentation/d/175eOaylsCZS1baE7dNA1MAGWnXSkh7Oo64Aya_Xd_m4/edit?usp=sharing
