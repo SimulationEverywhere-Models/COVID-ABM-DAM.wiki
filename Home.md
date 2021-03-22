@@ -34,4 +34,4 @@ Week 15: https://docs.google.com/presentation/d/1NHiUkHNn0IYbSROz36L4nKeBas1GEMf
 
 Week 16: https://docs.google.com/presentation/d/1nYzU5zqmUQ5V3TNO6TKhCzBejXtzTnj-kAWHPu5aw_k/edit?usp=sharing
 
-Oral Presentation: https://docs.google.com/presentation/d/175eOaylsCZS1baE7dNA1MAGWnXSkh7Oo64Aya_Xd_m4/edit?usp=sharing
+Week 17 (Oral Presentation): https://docs.google.com/presentation/d/175eOaylsCZS1baE7dNA1MAGWnXSkh7Oo64Aya_Xd_m4/edit?usp=sharing
