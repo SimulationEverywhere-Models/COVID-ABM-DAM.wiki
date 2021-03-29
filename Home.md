@@ -39,3 +39,5 @@ Week 17: https://docs.google.com/presentation/d/1iOR0m7NUP7wlE2rCLnsrezLXcw4e4vt
 Week 18 (Oral Presentation): https://docs.google.com/presentation/d/175eOaylsCZS1baE7dNA1MAGWnXSkh7Oo64Aya_Xd_m4/edit?usp=sharing
 
 Week 19: https://docs.google.com/presentation/d/1wvBAPNvm3w8sxzSQPipGXJyxTPOFf78xEHpzo4bPMuI/edit?usp=sharing
+
+Week 20: https://docs.google.com/presentation/d/1Av1lL0UOyBlb3pEpspwC1quIDxwJYfJtKTB0JTxcThc/edit?usp=sharing
