@@ -45,3 +45,5 @@ Week 20: https://docs.google.com/presentation/d/1Av1lL0UOyBlb3pEpspwC1quIDxwJYfJ
 Week 21: https://docs.google.com/presentation/d/1-B3f3UoVNGfrnGUtMq5YZWjPZBCcDvo4kyU3irbQ4uo/edit#slide=id.gcc27c0bffa_0_0
 
 Week 22: https://docs.google.com/presentation/d/1GfW0lw4-ii3Wn1z7uaE0NKlo1XpWERJgiAhVAoI-pRQ/edit?usp=sharing
+
+Video Presentation: https://docs.google.com/presentation/d/1kqZMcn0q4-NXbiAVskY0dIHZg1FIDgk7uHnvyJvEDiE/edit?usp=sharing
