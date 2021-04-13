@@ -46,4 +46,4 @@ Week 21: https://docs.google.com/presentation/d/1-B3f3UoVNGfrnGUtMq5YZWjPZBCcDvo
 
 Week 22: https://docs.google.com/presentation/d/1GfW0lw4-ii3Wn1z7uaE0NKlo1XpWERJgiAhVAoI-pRQ/edit?usp=sharing
 
-Video Presentation: https://docs.google.com/presentation/d/1kqZMcn0q4-NXbiAVskY0dIHZg1FIDgk7uHnvyJvEDiE/edit?usp=sharing
+Video Presentation Instructions: https://docs.google.com/presentation/d/1kqZMcn0q4-NXbiAVskY0dIHZg1FIDgk7uHnvyJvEDiE/edit?usp=sharing
