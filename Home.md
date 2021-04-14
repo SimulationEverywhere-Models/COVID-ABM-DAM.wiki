@@ -5,6 +5,10 @@ If you would like more information on installing the model, check the link below
 
 Video Presentation Instructions: https://docs.google.com/presentation/d/1kqZMcn0q4-NXbiAVskY0dIHZg1FIDgk7uHnvyJvEDiE/edit?usp=sharing
 
+**YouTube channel:**
+email: AgentBasedModelTeam@gmail.com
+Password: 5y5c49073ng1n33r1ngPr0j3ct
+
 **ABM weekly presentations:**
 
 Week 1: https://docs.google.com/presentation/d/1b6N0esc8U6StnJV7s_Q7rING4Qvm5JsTF_RAIZMjk3U/edit?usp=sharing
