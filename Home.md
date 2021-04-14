@@ -1,5 +1,9 @@
 Welcome to the COVID-ABM-DAM wiki!
 
+Video Presentation: https://youtu.be/aEPs7s26U_M
+If you would like more information on installing the model, check the link below:
+Video Presentation Instructions: https://docs.google.com/presentation/d/1kqZMcn0q4-NXbiAVskY0dIHZg1FIDgk7uHnvyJvEDiE/edit?usp=sharing
+
 **ABM weekly presentations:**
 
 Week 1: https://docs.google.com/presentation/d/1b6N0esc8U6StnJV7s_Q7rING4Qvm5JsTF_RAIZMjk3U/edit?usp=sharing
@@ -45,5 +49,3 @@ Week 20: https://docs.google.com/presentation/d/1Av1lL0UOyBlb3pEpspwC1quIDxwJYfJ
 Week 21: https://docs.google.com/presentation/d/1-B3f3UoVNGfrnGUtMq5YZWjPZBCcDvo4kyU3irbQ4uo/edit#slide=id.gcc27c0bffa_0_0
 
 Week 22: https://docs.google.com/presentation/d/1GfW0lw4-ii3Wn1z7uaE0NKlo1XpWERJgiAhVAoI-pRQ/edit?usp=sharing
-
-Video Presentation Instructions: https://docs.google.com/presentation/d/1kqZMcn0q4-NXbiAVskY0dIHZg1FIDgk7uHnvyJvEDiE/edit?usp=sharing
